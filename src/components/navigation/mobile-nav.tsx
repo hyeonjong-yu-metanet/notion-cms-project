@@ -7,7 +7,7 @@ import { Separator } from '@/components/ui/separator'
 
 const navItems = [
   { title: '홈', href: '/' },
-  { title: '로그인', href: '/login' },
+  { title: '블로그', href: '/blog' },
 ]
 
 interface MobileNavProps {

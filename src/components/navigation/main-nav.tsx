@@ -11,6 +11,7 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { title: '홈', href: '/' },
+  { title: '블로그', href: '/blog' },
 ]
 
 export function MainNav() {

@@ -28,6 +28,7 @@ NOTION_DATABASE_ID=your_notion_database_id
 ```
 
 > **Notion 설정 방법**
+>
 > 1. [Notion Integrations](https://www.notion.so/my-integrations)에서 Integration 생성
 > 2. 블로그 데이터베이스에 Integration 연결
 > 3. 데이터베이스 URL에서 Database ID 복사
@@ -36,13 +37,13 @@ NOTION_DATABASE_ID=your_notion_database_id
 
 블로그 데이터베이스에 아래 속성을 추가하세요.
 
-| 속성명 | 타입 |
-|--------|------|
-| `Title` | title |
-| `Category` | select |
-| `Tags` | multi_select |
-| `Published` | date |
-| `Status` | select (`초안` / `발행됨`) |
+| 속성명      | 타입                       |
+| ----------- | -------------------------- |
+| `Title`     | title                      |
+| `Category`  | select                     |
+| `Tags`      | multi_select               |
+| `Published` | date                       |
+| `Status`    | select (`초안` / `발행됨`) |
 
 ### 4. 개발 서버 실행
 
@@ -63,12 +64,12 @@ npm run dev
 
 ## 화면 구성
 
-| 경로 | 설명 |
-|------|------|
-| `/` | 홈 — 최근 글 목록 |
-| `/blog` | 전체 글 목록 + 카테고리 필터 |
-| `/blog/[slug]` | 글 상세 페이지 |
-| `/blog/category/[category]` | 카테고리별 글 목록 |
+| 경로                        | 설명                         |
+| --------------------------- | ---------------------------- |
+| `/`                         | 홈 — 최근 글 목록            |
+| `/blog`                     | 전체 글 목록 + 카테고리 필터 |
+| `/blog/[slug]`              | 글 상세 페이지               |
+| `/blog/category/[category]` | 카테고리별 글 목록           |
 
 ## 스크립트
 
